@@ -7,3 +7,6 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+Post.create(title: "GraphQL Basics", content: "Learn GraphQL in a day!")
+Post.create(title: "Rails with GraphQL", content: "Building APIs...")
+Comment.create(post: Post.first, user: "Alice", content: "Great post!")
